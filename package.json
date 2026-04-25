@@ -1,0 +1,17 @@
+{
+  "name": "reporecall-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Repo-scoped long-term memory platform for Claude Code and Codex",
+  "scripts": {
+    "build": "node --experimental-strip-types --check src/index.ts",
+    "dev": "node --experimental-strip-types src/index.ts",
+    "start": "node --experimental-strip-types src/index.ts",
+    "test": "node --experimental-strip-types --test test/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
